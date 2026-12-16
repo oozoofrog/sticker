@@ -1,6 +1,6 @@
 # One official multi-architecture OCI index; build/runtime inherit the same pristine base.
 # Pin evidence and update policy: docs/REPRODUCIBILITY.md (never replace with an arch digest).
-FROM node:24.22.1-bookworm-slim@sha256:be8204d4bd327363357f532187b752ff62759c31bedf98e9e18fc08c9cbd605c AS base
+FROM node:24.24.0-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8 AS base
 FROM base AS build
 WORKDIR /app
 COPY package.json package-lock.json ./
